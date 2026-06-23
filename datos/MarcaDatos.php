@@ -19,25 +19,25 @@ class MarcaDatos {
                             VALUES (:nombre)";
 
         return $conexion->execute_query([
-            ':nombre' => $marca['Nombre']
+            ':nombre' => $marca['NombreMarca']
         ]);
     }
 
     public function actualizarMarca($marca) {
         $conexion = new Conexion();
         $conexion->query = "UPDATE tbl_marcas
-                            SET Nombre = :nombre
+                            SET NombreMarca = :nombre
                             WHERE IdMarca = :idMarca";
 
         return $conexion->execute_query([
-            ':nombre'  => $marca['Nombre'],
+            ':nombre'  => $marca['NombreMarca'],
             ':idMarca' => $marca['IdMarca']
         ]);
     }
 
     public function obtenerMarcaPorId($idMarca) {
         $conexion = new Conexion();
-        $conexion->query = "SELECT IdMarca, Nombre
+        $conexion->query = "SELECT IdMarca, NombreMarca
                             FROM tbl_marcas
                             WHERE IdMarca = :idMarca";
 

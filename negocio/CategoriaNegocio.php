@@ -12,18 +12,18 @@ class CategoriaNegocio {
 
     private function limpiarDatos($datos) {
         return [
-            'Nombre' => isset($datos['Nombre']) ? trim($datos['Nombre']) : ''
+            'NombreCategoria' => isset($datos['NombreCategoria']) ? trim($datos['NombreCategoria']) : ''
         ];
     }
 
     private function validarCategoria($datos) {
         $errores = [];
 
-        if (!isset($datos['Nombre']) || empty(trim($datos['Nombre']))) {
+        if (!isset($datos['NombreCategoria']) || empty(trim($datos['NombreCategoria']))) {
             $errores[] = "El nombre de la categoría es obligatorio";
         }
 
-        if (isset($datos['Nombre']) && strlen(trim($datos['Nombre'])) > 255) {
+        if (isset($datos['NombreCategoria']) && strlen(trim($datos['NombreCategoria'])) > 255) {
             $errores[] = "El nombre de la categoría no debe superar los 255 caracteres";
         }
 

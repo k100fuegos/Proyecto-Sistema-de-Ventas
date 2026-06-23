@@ -55,7 +55,7 @@ function mostrarValor($valor) {
                 <div class="alert alert-warning">
                     ¿Está seguro de eliminar la siguiente marca?
                 </div>
-                <p><strong>Nombre:</strong> <?php echo mostrarValor($marca['Nombre']); ?></p>
+                <p><strong>Nombre:</strong> <?php echo mostrarValor($marca['NombreMarca']); ?></p>
 
                 <form action="eliminar.php?id=<?php echo mostrarValor($marca['IdMarca']); ?>" method="post">
                     <input type="hidden" name="IdMarca" value="<?php echo mostrarValor($marca['IdMarca']); ?>">

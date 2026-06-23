@@ -19,25 +19,25 @@ class CategoriaDatos {
                             VALUES (:nombre)";
 
         return $conexion->execute_query([
-            ':nombre' => $categoria['Nombre']
+            ':nombre' => $categoria['NombreCategoria']
         ]);
     }
 
     public function actualizarCategoria($categoria) {
         $conexion = new Conexion();
         $conexion->query = "UPDATE tbl_categorias
-                            SET Nombre = :nombre
+                            SET NombreCategoria = :NombreCategoria
                             WHERE IdCategoria = :idCategoria";
 
         return $conexion->execute_query([
-            ':nombre'      => $categoria['Nombre'],
+            ':NombreCategoria'      => $categoria['NombreCategoria'],
             ':idCategoria' => $categoria['IdCategoria']
         ]);
     }
 
     public function obtenerCategoriaPorId($idCategoria) {
         $conexion = new Conexion();
-        $conexion->query = "SELECT IdCategoria, Nombre
+        $conexion->query = "SELECT IdCategoria, NombreCategoria
                             FROM tbl_categorias
                             WHERE IdCategoria = :idCategoria";
 

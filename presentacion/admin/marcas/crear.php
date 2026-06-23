@@ -4,11 +4,11 @@ require_once __DIR__ . '/../../../negocio/MarcaNegocio.php';
 
 $marcaNegocio = new MarcaNegocio();
 $errores = [];
-$datos = ['Nombre' => ''];
+$datos = ['NombreMarca' => ''];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $datos = [
-        'Nombre' => $_POST['Nombre'] ?? ''
+        'NombreMarca' => $_POST['NombreMarca'] ?? ''
     ];
 
     $resultado = $marcaNegocio->crearMarca($datos);
@@ -55,7 +55,7 @@ function mostrarValor($valor) {
                 <form method="post" action="crear.php">
                     <div class="mb-3">
                         <label class="form-label">Nombre de la marca</label>
-                        <input type="text" name="Nombre" class="form-control" value="<?php echo mostrarValor($datos['Nombre']); ?>">
+                        <input type="text" name="NombreMarca" class="form-control" value="<?php echo mostrarValor($datos['NombreMarca']); ?>">
                     </div>
 
                     <button type="submit" class="btn btn-success">Guardar marca</button>

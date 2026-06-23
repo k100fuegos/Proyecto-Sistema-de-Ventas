@@ -54,7 +54,7 @@ function mostrarValor($valor) {
                                 <?php foreach ($categorias as $categoria): ?>
                                     <tr>
                                         <td><?php echo mostrarValor($categoria['IdCategoria']); ?></td>
-                                        <td><?php echo mostrarValor($categoria['Nombre']); ?></td>
+                                        <td><?php echo mostrarValor($categoria['NombreCategoria']); ?></td>
                                         <td>
                                             <a href="editar.php?id=<?php echo mostrarValor($categoria['IdCategoria']); ?>" class="btn btn-sm btn-warning">Editar</a>
                                             <a href="eliminar.php?id=<?php echo mostrarValor($categoria['IdCategoria']); ?>" class="btn btn-sm btn-danger">Eliminar</a>

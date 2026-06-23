@@ -55,7 +55,7 @@ function mostrarValor($valor) {
                 <div class="alert alert-warning">
                     ¿Está seguro de eliminar la siguiente categoría?
                 </div>
-                <p><strong>Nombre:</strong> <?php echo mostrarValor($categoria['Nombre']); ?></p>
+                <p><strong>Nombre:</strong> <?php echo mostrarValor($categoria['NombreCategoria']); ?></p>
 
                 <form action="eliminar.php?id=<?php echo mostrarValor($categoria['IdCategoria']); ?>" method="post">
                     <input type="hidden" name="IdCategoria" value="<?php echo mostrarValor($categoria['IdCategoria']); ?>">

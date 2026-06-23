@@ -20,7 +20,7 @@ if (!$categoria) {
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $datos = [
         'IdCategoria' => $idCategoria,
-        'Nombre'      => $_POST['Nombre'] ?? ''
+        'NombreCategoria'      => $_POST['NombreCategoria'] ?? ''
     ];
 
     $resultado = $categoriaNegocio->actualizarCategoria($datos);
@@ -68,7 +68,7 @@ function mostrarValor($valor) {
                 <form method="post" action="editar.php?id=<?php echo mostrarValor($categoria['IdCategoria']); ?>">
                     <div class="mb-3">
                         <label class="form-label">Nombre de la categoría</label>
-                        <input type="text" name="Nombre" class="form-control" value="<?php echo mostrarValor($categoria['Nombre']); ?>">
+                        <input type="text" name="NombreCategoria" class="form-control" value="<?php echo mostrarValor($categoria['NombreCategoria']); ?>">
                     </div>
 
                     <button type="submit" class="btn btn-success">Actualizar categoría</button>

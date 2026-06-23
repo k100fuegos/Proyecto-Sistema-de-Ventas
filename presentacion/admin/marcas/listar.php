@@ -54,7 +54,7 @@ function mostrarValor($valor) {
                                 <?php foreach ($marcas as $marca): ?>
                                     <tr>
                                         <td><?php echo mostrarValor($marca['IdMarca']); ?></td>
-                                        <td><?php echo mostrarValor($marca['Nombre']); ?></td>
+                                        <td><?php echo mostrarValor($marca['NombreMarca']); ?></td>
                                         <td>
                                             <a href="editar.php?id=<?php echo mostrarValor($marca['IdMarca']); ?>" class="btn btn-sm btn-warning">Editar</a>
                                             <a href="eliminar.php?id=<?php echo mostrarValor($marca['IdMarca']); ?>" class="btn btn-sm btn-danger">Eliminar</a>

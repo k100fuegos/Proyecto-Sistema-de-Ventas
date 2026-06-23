@@ -12,18 +12,18 @@ class MarcaNegocio {
 
     private function limpiarDatos($datos) {
         return [
-            'Nombre' => isset($datos['Nombre']) ? trim($datos['Nombre']) : ''
+            'NombreMarca' => isset($datos['NombreMarca']) ? trim($datos['NombreMarca']) : ''
         ];
     }
 
     private function validarMarca($datos) {
         $errores = [];
 
-        if (!isset($datos['Nombre']) || empty(trim($datos['Nombre']))) {
+        if (!isset($datos['NombreMarca']) || empty(trim($datos['NombreMarca']))) {
             $errores[] = "El nombre de la marca es obligatorio";
         }
 
-        if (isset($datos['Nombre']) && strlen(trim($datos['Nombre'])) > 255) {
+        if (isset($datos['NombreMarca']) && strlen(trim($datos['NombreMarca'])) > 255) {
             $errores[] = "El nombre de la marca no debe superar los 255 caracteres";
         }
 

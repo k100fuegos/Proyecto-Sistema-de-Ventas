@@ -20,7 +20,7 @@ if (!$marca) {
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $datos = [
         'IdMarca' => $idMarca,
-        'Nombre'  => $_POST['Nombre'] ?? ''
+        'NombreMarca'  => $_POST['NombreMarca'] ?? ''
     ];
 
     $resultado = $marcaNegocio->actualizarMarca($datos);
@@ -68,7 +68,7 @@ function mostrarValor($valor) {
                 <form method="post" action="editar.php?id=<?php echo mostrarValor($marca['IdMarca']); ?>">
                     <div class="mb-3">
                         <label class="form-label">Nombre de la marca</label>
-                        <input type="text" name="Nombre" class="form-control" value="<?php echo mostrarValor($marca['Nombre']); ?>">
+                        <input type="text" name="NombreMarca" class="form-control" value="<?php echo mostrarValor($marca['NombreMarca']); ?>">
                     </div>
 
                     <button type="submit" class="btn btn-success">Actualizar marca</button>
